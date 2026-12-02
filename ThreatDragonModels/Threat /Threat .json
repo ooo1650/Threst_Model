@@ -1,0 +1,18 @@
+{
+  "version": "2.6.2",
+  "release_version": "1",
+  "released_at": "2026-12-02",
+  "summary": {
+    "title": "Threat ",
+    "owner": "Sudip Dahal",
+    "description": "high-volume multi-branch supermarket enterprise modeled after Bhat-Bhateni Supermarket. The architecture connects 25+ regional retail branches to a Central Headquarters (HQ) core ERP and AI automation cluster. Local branch Point-of-Sale (POS) lanes, back-office terminals, and automated warehouse sensors synchronize continuously with HQ services and external financial, tax, and supplier APIs.\n",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 0,
+    "reviewer": "ME",
+    "threatTop": 0
+  }
+}
